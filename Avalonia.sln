@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniaApp", "AvaloniaApp\AvaloniaApp.csproj", "{5284AD75-E3EB-44EF-B895-D59B60720EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utils", "Utils\Utils.csproj", "{6E6F93B8-3524-4FF5-A3FD-DFE21D5EF8DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modul1", "Modul1\Modul1.csproj", "{9F4420CD-D70F-40B0-A98E-03272F224948}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5284AD75-E3EB-44EF-B895-D59B60720EC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5284AD75-E3EB-44EF-B895-D59B60720EC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5284AD75-E3EB-44EF-B895-D59B60720EC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5284AD75-E3EB-44EF-B895-D59B60720EC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E6F93B8-3524-4FF5-A3FD-DFE21D5EF8DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E6F93B8-3524-4FF5-A3FD-DFE21D5EF8DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E6F93B8-3524-4FF5-A3FD-DFE21D5EF8DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E6F93B8-3524-4FF5-A3FD-DFE21D5EF8DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F4420CD-D70F-40B0-A98E-03272F224948}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F4420CD-D70F-40B0-A98E-03272F224948}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F4420CD-D70F-40B0-A98E-03272F224948}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F4420CD-D70F-40B0-A98E-03272F224948}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

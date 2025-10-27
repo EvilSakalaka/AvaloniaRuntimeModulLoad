@@ -1,0 +1,13 @@
+C:\Users\user\RiderProjects\Avalonia\Utils\bin\Debug\net8.0\Utils.deps.json
+C:\Users\user\RiderProjects\Avalonia\Utils\bin\Debug\net8.0\Utils.dll
+C:\Users\user\RiderProjects\Avalonia\Utils\bin\Debug\net8.0\Utils.pdb
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.csproj.AssemblyReference.cache
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.AssemblyInfo.cs
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.dll
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\refint\Utils.dll
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\Utils.pdb
+C:\Users\user\RiderProjects\Avalonia\Utils\obj\Debug\net8.0\ref\Utils.dll

@@ -1,0 +1,17 @@
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.csproj.AssemblyReference.cache
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Avalonia\resources
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.AssemblyInfo.cs
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.dll
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\refint\Modul1.dll
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.pdb
+C:\Users\user\RiderProjects\Avalonia\Modul1\bin\Debug\net8.0\Modul1.deps.json
+C:\Users\user\RiderProjects\Avalonia\Modul1\bin\Debug\net8.0\Modul1.dll
+C:\Users\user\RiderProjects\Avalonia\Modul1\bin\Debug\net8.0\Modul1.pdb
+C:\Users\user\RiderProjects\Avalonia\Modul1\bin\Debug\net8.0\Utils.dll
+C:\Users\user\RiderProjects\Avalonia\Modul1\bin\Debug\net8.0\Utils.pdb
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\Modul1.csproj.Up2Date
+C:\Users\user\RiderProjects\Avalonia\Modul1\obj\Debug\net8.0\ref\Modul1.dll
